@@ -1,0 +1,47 @@
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# MongoDB
+pymongo>=4.11
+
+# Vector database
+qdrant-client
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# AI
+langchain
+langchain-core
+langchain-groq
+langgraph
+sentence-transformers
+
+# Document processing
+pymupdf
+python-docx
+openpyxl
+pandas
+docling
+
+# Video processing
+faster-whisper==1.2.1
+av==18.1.1
+
+# Background jobs
+celery[redis]
+redis
+
+# Utilities
+GitPython
+
+
